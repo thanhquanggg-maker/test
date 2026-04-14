@@ -1,0 +1,543 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background: #f8f9fa;
+}
+
+
+.menu {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 10px;
+}
+
+/* HEADER*/
+header {
+    background-color: #00bfff;
+    color: rgb(255, 255, 255);
+    padding: 10px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: 800;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+/*giữ khung navbar*/
+.top-bar {
+    background: rgba(255, 255, 255, 0.2);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    backdrop-filter: blur(10px);
+}
+
+.search-bar {
+    flex: 1;
+    max-width: 380px;
+    display: flex;
+    background: #fff;
+    border-radius: 50px;
+    padding: 4px 8px 4px 35px;
+
+
+}
+
+.search-bar input {
+    flex: 1;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    color: #333;
+    padding: 10px 0;
+    background: transparent;
+}
+
+.search-bar input::placeholder {
+    color: #999;
+}
+
+.search-bar button {
+    background: #00b894;
+    color: white;
+    border: none;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.search-bar button:hover {
+    background: #00a085;
+}
+
+/*NAVBAR*/
+div a {
+    color: #000000;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 500;
+    padding: 10px 30px 10px 30px;
+}
+
+div a:hover {
+    color: rgb(253, 0, 0);
+}
+
+div a.active {
+    color: #00b894;
+    background: #e6f7f2;
+    font-weight: 700;
+}
+
+
+
+/*slide banner*/
+.slide {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.slide:nth-child(1) {
+    animation: slide1 20s infinite;
+}
+
+.slide:nth-child(2) {
+    animation: slide2 20s infinite;
+}
+
+.slide:nth-child(3) {
+    animation: slide3 20s infinite;
+}
+
+.slide:nth-child(4) {
+    animation: slide4 20s infinite;
+}
+
+.slide:nth-child(5) {
+    animation: slide5 20s infinite;
+}
+
+@keyframes slide1 {
+    0% {
+        transform: translateX(100%);
+    }
+
+    5% {
+        transform: translateX(0);
+    }
+
+    20% {
+        transform: translateX(0);
+    }
+
+    25% {
+        transform: translateX(-100%);
+    }
+
+    100% {
+        transform: translateX(-100%);
+    }
+}
+
+
+@keyframes slide2 {
+    0% {
+        transform: translateX(100%);
+    }
+
+    15% {
+        transform: translateX(100%);
+    }
+
+    20% {
+        transform: translateX(0);
+    }
+
+    35% {
+        transform: translateX(0);
+    }
+
+    40% {
+        transform: translateX(-100%);
+    }
+
+    100% {
+        transform: translateX(-100%);
+    }
+}
+
+@keyframes slide3 {
+    0% {
+        transform: translateX(100%);
+    }
+
+    35% {
+        transform: translateX(100%);
+    }
+
+    40% {
+        transform: translateX(0);
+    }
+
+    55% {
+        transform: translateX(0);
+    }
+
+    60% {
+        transform: translateX(-100%);
+    }
+
+    100% {
+        transform: translateX(-100%);
+    }
+}
+
+@keyframes slide4 {
+    0% {
+        transform: translateX(100%);
+    }
+
+    55% {
+        transform: translateX(100%);
+    }
+
+    60% {
+        transform: translateX(0);
+    }
+
+    75% {
+        transform: translateX(0);
+    }
+
+    80% {
+        transform: translateX(-100%);
+    }
+
+    100% {
+        transform: translateX(-100%);
+    }
+}
+
+@keyframes slide5 {
+    0% {
+        transform: translateX(100%);
+    }
+
+    75% {
+        transform: translateX(100%);
+    }
+
+    80% {
+        transform: translateX(0);
+    }
+
+    95% {
+        transform: translateX(0);
+    }
+
+    100% {
+        transform: translateX(-100%);
+    }
+}
+
+
+.banner {
+    position: relative;
+    height: 100px;
+    min-height: 650px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+.banner img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+
+}
+
+/*hiển thị trên banner*/
+.banner h1,
+.banner button {
+    z-index: 1;
+}
+
+.banner h1 {
+    color: white;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7);
+    font-size: 52px;
+    margin-bottom: 17px;
+    padding-right: 30px;
+}
+
+/*banner button*/
+.banner button {
+    background: #ffcc00;
+    color: #000000;
+    padding: 12px 30px 12px 30px;
+    font-size: 18px;
+    font-weight: 700;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.4s;
+
+}
+
+.banner button:hover {
+    transform: scale(1.1) translateY(-3px);
+    background: #ffd633;
+}
+
+/*text_duoi_banner*/
+.timkiem {
+    text-align: center;
+    padding: 50px 20px;
+    background-color: #f5f5f5;
+}
+
+.timkiem-list {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 30px;
+}
+
+.timkiem-item {
+    width: 30%;
+}
+
+.timkiem-item i {
+    font-size: 40px;
+    color: #1ba7c9;
+    margin-bottom: 10px;
+}
+
+/*Section*/
+section {
+    background-color: #fff;
+}
+
+/*h2*/
+h2 {
+    text-align: center;
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: #222;
+    position: relative;
+}
+
+h2::after {
+    content: '';
+    width: 80px;
+    height: 4px;
+    background: #00b894;
+    display: block;
+    margin: 12px auto;
+    border-radius: 2px;
+}
+
+/*Địa Điểm*/
+.places {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.places h2 {
+    color: #2c3e50;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+
+.places>table {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    border-collapse: separate;
+    border-spacing: 20px;
+}
+
+
+.places>table>tbody>tr>td {
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+    vertical-align: top;
+}
+
+.places>table>tbody>tr>td:hover {
+    transform: translateY(-5px);
+}
+
+.places img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+}
+
+
+.places table table {
+    width: 100%;
+}
+
+.places table table td {
+    padding: 15px 10px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.places table table td:first-child {
+    color: #ff0000;
+    border-right: 1px solid #eee;
+    cursor: pointer;
+}
+
+.places table table td:last-child {
+    color: #3498db;
+    cursor: pointer;
+}
+
+/*tour du lịch*/
+#left {
+    width: 196px;
+    float: left;
+}
+
+#right {
+    width: 196px;
+    float: left;
+}
+
+/*video*/
+.text_video {
+    font-size: 32px;
+    font-weight: 500;
+}
+
+.video-intro {
+    text-align: center;
+    padding: 30px;
+}
+
+.video-section {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.video {
+    width: 500px;
+    height: 300px;
+    margin: 15px;
+    border-radius: 10px;
+}
+
+/*contact*/
+.contact {
+    background: #f1f8f6;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 48px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+}
+
+.contact input,
+.contact textarea {
+    width: 100%;
+    padding: 16px 20px;
+    margin-bottom: 24px;
+    border: 2px solid #ddd;
+    border-radius: 12px;
+    font-size: 17.6px;
+    transition: border 0.3s;
+}
+
+.contact input:focus,
+.contact textarea:focus {
+    outline: none;
+    border-color: #00b894;
+    box-shadow: 0 0 0 4px rgba(0, 184, 148, 0.2);
+}
+
+.contact textarea {
+    min-height: 160px;
+    resize: vertical;
+}
+
+.contact button {
+    background: #00b894;
+    color: white;
+    border: none;
+    padding: 16px 50px;
+    font-size: 20.8px;
+    font-weight: 700;
+    border-radius: 50px;
+    cursor: pointer;
+    display: block;
+    margin: 0 auto;
+    transition: all 0.4s;
+}
+
+.contact button:hover {
+    background: #00a085;
+    transform: scale(1.05);
+}
+
+/*footer*/
+footer {
+    background: #808080;
+    color: #ffffff;
+    font-weight: 600;
+    text-align: center;
+    padding: 40px 5%;
+    font-size: 17.6px;
+}
+
+/* Footer */
+footer {
+    background-color: #000000;
+    color: white;
+    padding: 10px 0;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+}
+
+.footer-container div {
+    width: 30%;
+}
